@@ -633,8 +633,8 @@
 /* Portrait mobile correction: smaller, left/up CTA buttons and raised welcome copy only. */
 @media (max-width:560px) and (orientation:portrait){
   body .hero-actions-strip{
-    bottom:18%!important;
-    left:31%!important;
+    bottom:34%!important;
+    left:24%!important;
     transform:translateX(-50%)!important;
     gap:.14rem!important;
     padding:.12rem .14rem!important;
@@ -647,7 +647,7 @@
     min-height:0!important;
   }
   body #welcome .welcome-inner{
-    transform:translateY(-55px)!important;
+    transform:translateY(-75px)!important;
     padding-inline:.7rem!important;
     max-width:100%!important;
   }
