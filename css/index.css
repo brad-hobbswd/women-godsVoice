@@ -675,9 +675,9 @@
 /* Coordinated portrait-phone hero layout: buttons clear the subtitle; welcome copy sits lower in parchment. */
 @media (max-width:560px) and (orientation:portrait){
   body .hero-actions-strip{
-    top:67%!important;
+    top:76%!important;
     bottom:auto!important;
-    left:23%!important;
+    left:28%!important;
     transform:translateX(-50%)!important;
     width:max-content!important;
     max-width:82%!important;
@@ -695,7 +695,7 @@
     letter-spacing:.02em!important;
   }
   body #welcome .welcome-inner{
-    transform:translateY(25px)!important;
+    transform:translateY(12px)!important;
     padding-inline:.75rem!important;
     max-width:100%!important;
   }
