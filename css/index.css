@@ -670,3 +670,51 @@
     margin:.18rem auto 0!important;
   }
 }
+
+
+/* Coordinated portrait-phone hero layout: buttons clear the subtitle; welcome copy sits lower in parchment. */
+@media (max-width:560px) and (orientation:portrait){
+  body .hero-actions-strip{
+    top:39%!important;
+    bottom:auto!important;
+    left:23%!important;
+    transform:translateX(-50%)!important;
+    width:max-content!important;
+    max-width:82%!important;
+    gap:.12rem!important;
+    padding:.08rem .1rem!important;
+    background:rgba(50,24,45,.78)!important;
+    border:1px solid rgba(215,185,120,.65)!important;
+    border-radius:4px!important;
+  }
+  body .hero-actions-strip .button{
+    font-size:.3rem!important;
+    padding:.1rem .16rem!important;
+    line-height:1!important;
+    min-height:0!important;
+    letter-spacing:.02em!important;
+  }
+  body #welcome .welcome-inner{
+    transform:translateY(25px)!important;
+    padding-inline:.75rem!important;
+    max-width:100%!important;
+  }
+  body #welcome .section-kicker{
+    font-size:.43rem!important;
+    letter-spacing:.04em!important;
+    line-height:1.15!important;
+    white-space:normal!important;
+    margin-bottom:.12rem!important;
+  }
+  body #welcome h2{
+    font-size:clamp(.95rem,4.2vw,1.12rem)!important;
+    line-height:1.08!important;
+    margin:.15rem 0 .22rem!important;
+  }
+  body #welcome p{
+    font-size:.48rem!important;
+    line-height:1.25!important;
+    max-width:100%!important;
+    margin:.12rem auto 0!important;
+  }
+}
