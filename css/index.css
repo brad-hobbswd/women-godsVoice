@@ -723,7 +723,7 @@
 /* Portrait mobile: lift the gold transition bar and journey heading group together. */
 @media (max-width:560px) and (orientation:portrait){
   body .independent-gold-transition.section-transition-divider{
-    transform:translateY(10px)!important;
+    transform:translateY(-15px)!important;
   }
   body #journey .journey-inner>.section-heading{
     transform:translateY(-24px)!important;
