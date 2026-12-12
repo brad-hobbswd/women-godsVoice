@@ -3528,3 +3528,18 @@ body #journey .week-grid,
 body #about-study .about-layout {
   position: relative;
 }
+
+
+/* DESKTOP WELCOME POSITION AND EXCESS SPACE FIX */
+@media (min-width: 1101px) {
+  body main > #welcome,
+  body main > .welcome {
+    padding-top: clamp(260px, 29vw, 370px) !important;
+    padding-bottom: 0 !important;
+  }
+
+  body main > #welcome .welcome-inner,
+  body main > .welcome .welcome-inner {
+    transform: translateY(-20px) !important;
+  }
+}
