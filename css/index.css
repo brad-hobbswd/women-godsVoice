@@ -729,3 +729,63 @@
     transform:translateY(-24px)!important;
   }
 }
+
+
+/* REFINED SECTION DIVIDER
+   Replace the heavy dimensional gold bar with a quiet ornamental separator.
+   The hero artwork, overlay position, welcome placement, and section spacing
+   are intentionally left unchanged. */
+.independent-gold-transition.section-transition-divider{
+  position:relative!important;
+  left:auto!important;
+  top:auto!important;
+  transform:none!important;
+  width:min(88%,980px)!important;
+  margin:0 auto 1rem!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:.85rem!important;
+  color:#a77b3d!important;
+  font-family:Georgia,serif!important;
+  font-size:1.35rem!important;
+  line-height:1!important;
+  text-shadow:none!important;
+  opacity:1!important;
+}
+.independent-gold-transition.section-transition-divider::before,
+.independent-gold-transition.section-transition-divider::after{
+  content:""!important;
+  display:block!important;
+  flex:1 1 auto!important;
+  height:1px!important;
+  border:0!important;
+  border-radius:0!important;
+  background:linear-gradient(90deg,transparent 0%,#c9a66b 22%,#a77b3d 50%,#c9a66b 78%,transparent 100%)!important;
+  box-shadow:none!important;
+}
+.independent-gold-transition.section-transition-divider span{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  color:#a77b3d!important;
+  font-size:1em!important;
+  line-height:1!important;
+  text-shadow:none!important;
+}
+@media(max-width:800px){
+  .independent-gold-transition.section-transition-divider{
+    width:90%!important;
+    gap:.55rem!important;
+    font-size:1.15rem!important;
+    margin-bottom:.8rem!important;
+  }
+}
+@media(max-width:560px){
+  .independent-gold-transition.section-transition-divider{
+    width:92%!important;
+    gap:.4rem!important;
+    font-size:1rem!important;
+    margin-bottom:.65rem!important;
+  }
+}
