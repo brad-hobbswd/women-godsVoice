@@ -3540,6 +3540,6 @@ body #about-study .about-layout {
 
   body main > #welcome .welcome-inner,
   body main > .welcome .welcome-inner {
-    transform: translateY(-20px) !important;
+    transform: translateY(-65px) !important;
   }
 }
