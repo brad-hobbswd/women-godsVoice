@@ -808,3 +808,29 @@
 @media(max-width:560px){
   #journey>.independent-gold-transition.section-transition-divider{top:-10px!important;width:92%!important;}
 }
+
+
+/* Ensure the divider can layer above the welcome overlay at the section boundary. */
+#journey{
+  position:relative!important;
+  z-index:20!important;
+}
+#journey>.independent-gold-transition.section-transition-divider{
+  position:absolute!important;
+  left:50%!important;
+  top:-18px!important;
+  transform:translateX(-50%)!important;
+  z-index:40!important;
+  display:flex!important;
+  visibility:visible!important;
+  opacity:1!important;
+  pointer-events:none!important;
+}
+#journey>.independent-gold-transition.section-transition-divider::before,
+#journey>.independent-gold-transition.section-transition-divider::after{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+}
+@media(max-width:800px){#journey>.independent-gold-transition.section-transition-divider{top:-14px!important;}}
+@media(max-width:560px){#journey>.independent-gold-transition.section-transition-divider{top:-10px!important;}}
