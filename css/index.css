@@ -729,3 +729,22 @@
     transform:translateY(-24px)!important;
   }
 }
+
+
+/* DESKTOP HERO TRANSITION: keep the parchment-and-gold overlay below the
+   top of the hero artwork so the decorative gold rail has room to breathe. */
+@media (min-width: 1101px) {
+  body .hero-transition-overlay {
+    top: calc(100% - clamp(190px, 18vw, 260px)) !important;
+    bottom: auto !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    object-position: center top !important;
+  }
+  body .hero {
+    overflow: visible !important;
+  }
+}
