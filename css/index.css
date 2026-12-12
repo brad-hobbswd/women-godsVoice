@@ -3543,3 +3543,12 @@ body #about-study .about-layout {
     transform: translateY(-65px) !important;
   }
 }
+
+
+/* DESKTOP: REMOVE EXCESS SPACE ABOVE THE SEVEN-WEEK JOURNEY */
+@media (min-width: 1101px) {
+  body main > #journey,
+  body main > .journey {
+    padding-top: 3.5rem !important;
+  }
+}
