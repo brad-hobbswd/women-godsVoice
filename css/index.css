@@ -834,3 +834,31 @@
 }
 @media(max-width:800px){#journey>.independent-gold-transition.section-transition-divider{top:-14px!important;}}
 @media(max-width:560px){#journey>.independent-gold-transition.section-transition-divider{top:-10px!important;}}
+
+
+/* RESTORE THE COMPLETE HOME HERO AND PARCHMENT TRANSITION ARTWORK */
+body main>.hero{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  height:auto!important;
+  min-height:0!important;
+}
+body main>.hero>.hero-banner{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+}
+body main>.hero>.hero-transition-overlay{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  pointer-events:none!important;
+}
+@media(max-width:1100px){
+  body main>.hero>.hero-transition-overlay{display:block!important;}
+}
