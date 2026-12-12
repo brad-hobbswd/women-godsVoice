@@ -1,95 +1,106 @@
-/* HEAR, DISCERN, RESPOND — HOME PAGE
-   Clean responsive stylesheet. Replaces the accumulated conflicting overrides. */
-
-:root {
-  --plum: #32182d;
-  --plum-deep: #24111f;
-  --plum-soft: #5b344f;
-  --gold: #b58a45;
-  --gold-light: #d7b978;
-  --cream: #f7ebdd;
-  --sand: #e8d4b5;
-  --olive: #6e7951;
-  --brown: #5b3525;
-  --ink: #352a27;
-  --muted: #75665c;
-  --white: #fffaf4;
-  --shadow: 0 16px 38px rgba(45, 24, 36, .16);
-  --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'DM Sans', Arial, sans-serif;
+  right: 0 !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: none !important;
+  object-fit: contain !important;
+  object-position: center top !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: none !important;
+  z-index: 8 !important;
 }
 
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-body {
-  margin: 0;
-  background: var(--plum);
-  color: var(--ink);
-  font-family: var(--sans);
-  line-height: 1.7;
-}
-a { color: inherit; }
-img { max-width: 100%; }
+/* Keep the action strip above both banner images. */
 
-.skip-link {
-  position: absolute;
-  left: -9999px;
-  top: 0;
-  z-index: 999;
-  padding: .8rem;
-  color: white;
-  background: var(--plum);
+body main > .hero > .hero-actions-strip {
+  z-index: 12 !important;
 }
-.skip-link:focus { left: 1rem; }
 
-/* Header and navigation */
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  color: var(--cream);
-  background: rgba(50, 24, 45, .98);
-  box-shadow: 0 5px 20px rgba(20, 10, 18, .16);
+/* Welcome copy remains readable and follows the hero in page flow. */
+
+body main > #welcome,
+body main > .welcome {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  z-index: 10 !important;
 }
-.header-inner {
-  max-width: 1400px;
-  margin: auto;
-  padding: .75rem 1.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
+
+/* Keep the Seven-Week Journey and its divider in the normal flow. */
+
+body main > #journey,
+body main > .journey {
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  z-index: 2 !important;
 }
-.brand {
-  display: flex;
-  align-items: center;
-  gap: .7rem;
-  text-decoration: none;
-  white-space: nowrap;
+
+body #journey > .independent-gold-transition.section-transition-divider {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  transform: none !important;
+  margin: 0 auto 1rem !important;
+  z-index: 35 !important;
 }
-.brand-mark { color: var(--gold-light); font-size: 1.65rem; }
-.brand-name {
-  font-family: var(--serif);
-  font-size: clamp(1rem, 1.25vw, 1.35rem);
-  letter-spacing: .045em;
+
+/* Desktop: restore the original generous overlap between the two images. */
+
+@media (min-width: 1101px) {
+  body main > .hero > .hero-transition-overlay {
+    top: calc(100% - clamp(290px, 28vw, 380px)) !important;
+    bottom: auto !important;
+  }
+
+  body main > #welcome,
+  body main > .welcome {
+    padding-top: clamp(360px, 40vw, 490px) !important;
+    background: transparent !important;
+  }
 }
-.primary-nav { display: flex; align-items: center; gap: clamp(.65rem, 1.5vw, 1.4rem); }
-.primary-nav a, .footer-nav a { text-decoration: none; font-size: .78rem; letter-spacing: .035em; }
-.primary-nav a { color: #f8ead8; transition: color .2s; }
-.primary-nav a:hover, .primary-nav a:focus, .primary-nav a.active { color: var(--gold-light); }
-.primary-nav a.active::after {
-  content: "";
-  display: block;
-  height: 2px;
-  margin-top: 4px;
-  background: var(--gold);
+
+/* Tablet: retain a clear layered transition without hiding the copy. */
+
+@media (min-width: 561px) and (max-width: 1100px) {
+  body main > .hero > .hero-transition-overlay {
+    top: auto !important;
+    bottom: -250px !important;
+  }
+
+  body main > #welcome,
+  body main > .welcome {
+    padding: 72px 1.25rem 1rem !important;
+    background: var(--cream) !important;
+  }
 }
-.menu-toggle {
-  display: none;
-  padding: .6rem;
-  color: white;
-  background: transparent;
-  border: 1px solid var(--gold);
-  border-radius: 4px;
+
+/* Phones: preserve the image overlap while keeping text legible. */
+
+@media (max-width: 560px) {
+  body main > .hero > .hero-transition-overlay {
+    top: auto !important;
+    bottom: -125px !important;
+  }
+
+  body main > #welcome,
+  body main > .welcome {
+    padding: 2.25rem 1rem 2.5rem !important;
+    background: var(--cream) !important;
+  }
 }
-.menu-toggle span { display: block; width: 22px; height: 2px; margin: 4px; background: var(--cream); }
+
+/* Preserve the original section typography and card layouts. */
+
+body #journey .journey-inner,
+body #journey .week-grid,
+body #about-study .about-layout {
+  position: relative;
+}
